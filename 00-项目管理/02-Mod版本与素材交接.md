@@ -11,10 +11,10 @@
 | 游戏与规则 | GT New Horizons 2.9.3 · Minecraft 1.7.10 Forge · 重制规则。使用 `/dq rework film`，保留双方次序、种子及慢动作时间 |
 | 交付目录 | `E:/Minecraft Mod/GTNH-MachineArena/交付/2.1.0/`，内含 `SHA256SUMS.txt`、`实机对照.csv`、`视频检测.csv` 和本机媒体 |
 | 安装包 | `GTNH-MachineArena-2.1.0.jar`，SHA-256 为 `e90b9b88a9e4acda598ff45ab767e229c953fc9bb9e80d2fa76479704bbfddc1` |
-| 录制环境 | 隔离环境保存在 `E:/AI-Video/.local/machine-arena-293/`。源录制代号 F3H、F3C、F3I、F3D 见上游实机对照表。本项目只读引用交付版 |
+| 录制环境 | 隔离环境在 `E:/Minecraft Mod/GTNH-MachineArena-Local/machine-arena-293/`。四场的 F3 代号用于追查日志和实机对照表，历史画面从上方交付目录读取 |
 | 版本结论 | [四场实录及合集](../02-素材索引/README.md) 已登记。2.1.0 部分目标欠缺，用户尚未认可用于正式制作 |
 
-来自旧 AI-Video 的 `01-工程/GTNH-机器斗蛐蛐` 为指向模组目录的 NTFS 联接。原记录和校验按同一份文件处理。大文件留在模组交付目录，本仓保存路径、规格、语义和哈希。
+旧工作区的机斗入口、原始采集、独立录音及试剪已退出交接。核片按 `交付/2.1.0/` 内的四个 88 秒带声文件和一份 48 秒合集逐个核对 SHA-256。测试日志和复查入口见模组仓 `开发管理/迁移记录.md`。
 
 ## 收到未来版本时
 
